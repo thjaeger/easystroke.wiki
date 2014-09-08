@@ -21,8 +21,7 @@ NOTE: You might have to install 'xorg-x11-server-sdk' to successfully build on 1
 	
 	pisi it make gcc  gtkmm boost-devel intltool
 	
-For Pardus, you also have to add -lXi to the LIBS row in the Makefile in order to get the app to compile. [[br]]
-...
+For Pardus, you also have to add -lXi to the LIBS row in the Makefile in order to get the app to compile.
 
 # Releases
 [Sourceforge download page](http://sourceforge.net/project/showfiles.php?group_id=229797)
