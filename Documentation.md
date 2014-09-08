@@ -2,7 +2,7 @@ Note: The documentation is outdated.  Help in keeping this up to date is always 
 
 Easystroke is a gesture-recognition program, which can execute predefined actions based on "gestures" that you draw on the screen. To see what this is all about, start easystroke and begin drawing a few gestures by holding down the middle mouse button and moving your mouse/pen around. (Peek ahead a little bit if the middle button is inconvenient for you.) Right now, nothing happens yet when you draw a gesture, so let's define some actions next.
 
-Say you want to use gestures to switch tabs in Firefox. Click on the tray icon to open the program's configuration dialog and then _Add Action'' to define your first action. An editable text field appears showing the preliminary name of the gesture, ''Gesture 1''. Change that to ''tab-left'', then select ''Key'' in the type column and press the key combination that goes one tab to the left, namely ''Ctrl+Page Up'' (you could also use ''Ctrl+Left'', but that won't work in some other apps such as gnome-terminal). Now click on ''Record Stroke'', hold down the middle button and move your mouse to the left. Of course you could have just as well used any other shape, including something curvy. A ''tab-right'' gesture can be defined in the same way, this time moving the mouse to the right (the key combination is ''Ctrl+Page Down_, by the way). If you open a Firefox window with a bunch of open tabs, you can now switch tabs just by drawing the gestures you just defined, without having to move you mouse to the other end of the screen).
+Say you want to use gestures to switch tabs in Firefox. Click on the tray icon to open the program's configuration dialog and then _Add Action_ to define your first action. An editable text field appears showing the preliminary name of the gesture, _Gesture 1_. Change that to _tab-left_, then select _Key_ in the type column and press the key combination that goes one tab to the left, namely _Ctrl+Page Up_ (you could also use _Ctrl+Left_, but that won't work in some other apps such as gnome-terminal). Now click on _Record Stroke_, hold down the middle button and move your mouse to the left. Of course you could have just as well used any other shape, including something curvy. A _tab-right_ gesture can be defined in the same way, this time moving the mouse to the right (the key combination is _Ctrl+Page Down_, by the way). If you open a Firefox window with a bunch of open tabs, you can now switch tabs just by drawing the gestures you just defined, without having to move you mouse to the other end of the screen).
 
 The rest of the document describes the program's options in more detail. Note that preferences are always saved instantly, so you don't need to worry about losing your newly-recorded strokes if there is a crash. You can quit easystroke by right-clicking on the tray icon and selecting _Quit_.
 
@@ -12,7 +12,7 @@ This is the list of strokes and their associated actions. Adding and deleting li
 
 # Command
 
-Executes a shell command. For example, you could use the tool _xte'' (from the Debian/Ubuntu package ''xautomation_) to emulate an arbitrary sequence of key presses (but see below for single key presses).
+Executes a shell command. For example, you could use the tool _xte_ (from the Debian/Ubuntu package _xautomation_) to emulate an arbitrary sequence of key presses (but see below for single key presses).
 
 # Key
 
@@ -24,7 +24,7 @@ Inserts a fixed text into the application.  For characters that are not associat
 
 # Ignore
 
-Sends the next "stroke" directly to the application. An useful feature of this action is that it can also hold down a modifier for the next thing you do with your mouse: To set this up, click on the entry in the _Argument'' column and hold down the modifier(s) and in arbitrary key. So for example, in most window managers, you can move or resize windows using the ''move_ action in the screenshot above.
+Sends the next "stroke" directly to the application. An useful feature of this action is that it can also hold down a modifier for the next thing you do with your mouse: To set this up, click on the entry in the _Argument_ column and hold down the modifier(s) and in arbitrary key. So for example, in most window managers, you can move or resize windows using the _move_ action in the screenshot above.
 
 # Scroll
 
@@ -41,13 +41,13 @@ Emulates a button press, again possibly with modifiers. If you need to be able t
 
 [[Image(MiscWikiFiles:easystroke-apps.png)]]
 
-By default, gestures work in any application (unless the application is disabled entirely, which can be set up on the _Preferences'' tab).  This feature allows you to set up easystroke to behave differently depending on which application the cursor is in.  To use the feature, simply open the ''Applications'' expander on the ''Actions'' tab.  You can maintain a list of applications, whose behavior differs from the default by using the ''Add Application'' and ''Remove Application'' buttons.  The special entry ''Default_ refers to all other applications.  To edit the list of gestures for an application simply click on the application.
+By default, gestures work in any application (unless the application is disabled entirely, which can be set up on the _Preferences_ tab).  This feature allows you to set up easystroke to behave differently depending on which application the cursor is in.  To use the feature, simply open the _Applications_ expander on the _Actions_ tab.  You can maintain a list of applications, whose behavior differs from the default by using the _Add Application_ and _Remove Application_ buttons.  The special entry _Default_ refers to all other applications.  To edit the list of gestures for an application simply click on the application.
 
-It is important to understand how application-dependent gestures are stored:  Rather than maintaining a list of actions for each applications, easystroke only stores the *difference* to its parent node _Default''.  This means that all default actions are available in your applications, and if you add or delete a gesture in the ''Default'' actions, this change will be reflected in all applications.  On the other hand, adding, changing or deleting gestures for a specific application never affects the list of default actions in any way, and you can revert to the default at any time using the ''Reset Action(s)'' button.  You can even bring actions back from the dead by enabling the ''Show deleted rows_ check box and then resetting the deleted actions.  It is easy to tell which actions have been changed compared with the default: changed entries are rendered bold; deleted actions appear grayed out.
+It is important to understand how application-dependent gestures are stored:  Rather than maintaining a list of actions for each applications, easystroke only stores the *difference* to its parent node _Default_.  This means that all default actions are available in your applications, and if you add or delete a gesture in the _Default_ actions, this change will be reflected in all applications.  On the other hand, adding, changing or deleting gestures for a specific application never affects the list of default actions in any way, and you can revert to the default at any time using the _Reset Action(s)_ button.  You can even bring actions back from the dead by enabling the _Show deleted rows_ check box and then resetting the deleted actions.  It is easy to tell which actions have been changed compared with the default: changed entries are rendered bold; deleted actions appear grayed out.
 
 The power of this approach is best illustrated by an example:  The screenshot above shows some modifications that were made to the action list for the gnome-terminal application.  Most applications with a tabbed interface use Ctrl+T as a shortcut for opening a tab, but gnome-terminal uses the non-standard Shift+Ctrl+T combination, so that the user can use Ctrl+T to interact with terminal applications.  In easystroke, we can simply change the key combination for gnome-terminal to Shift+Ctrl+T without affecting any other applications.  Similarly, gnome-terminal doesn't support to reopen a closed tab, so we can simply delete the action from the list.
 
-If you'd like several application to be have in a similar way, you may combine them to an _Application Group''.  All applications belonging to the application group inherit their gestures from the group, which in turn inherits its actions from its parent.  Easystroke allows arbitrary trees (with root ''Default_) as its hierarchy for applications and groups.
+If you'd like several application to be have in a similar way, you may combine them to an _Application Group_.  All applications belonging to the application group inherit their gestures from the group, which in turn inherits its actions from its parent.  Easystroke allows arbitrary trees (with root _Default_) as its hierarchy for applications and groups.
 
 [[Image(MiscWikiFiles:easystroke-preferences.png)]]
 
@@ -73,7 +73,6 @@ The following three methods are available to show strokes on the screen:
   * _Fire (compiz)_ Draws gestures as fire. Requires the firepaint and dbus compiz plugins to be enabled and needs a very recent firepaint version from compiz fusion git.
   * _Water (compiz)_ Uses compiz' water plugin to draw gestures.
 
- [[br]]
 If the 'Show popups' option is enabled a small popup will be shown whenever a gesture has been successfully identified. The 'optimized for left-handed operation' option will cause the popup to be shown to the left of the cursor so that left-handed Tablet PC users will be able to see it.
 
 # Tablet Options
