@@ -58,11 +58,11 @@ You can fetch the [latest development tree](http://github.com/thjaeger/easystrok
 
 # Documentation
 
-[wiki:Documentation]
+[Documentation](../Documentation)
 
-[TipsAndTricks Tips & Tricks]
+[Tips & Tricks](../TipsAndTricks)
 
-[BuildInstructions Build Instructions]
+[Build Instructions](../BuildInstructions)
 
 Easystroke is distributed under the [ISC License](http://github.com/thjaeger/easystroke/tree/master%2FLICENSE?raw=true).
 
@@ -70,9 +70,9 @@ Easystroke is distributed under the [ISC License](http://github.com/thjaeger/eas
 
 If you encounter any bugs or problems with easystroke, please report them, preferably using [trac](https://sourceforge.net/apps/trac/easystroke/report) (be sure to assign the ticket to me (thjaeger), so that I get notified by e-mail). Feature suggestions are also welcome, but note that I only have limited time to implement new features (usually, changes in the X server are enough to keep me busy).
 
-The easystroke website is a wiki that anyone can edit (with the exception of the front page). Please feel free to add any information (tutorials, documentation, etc.) that might be interesting to other users. Work on the [wiki:Documentation] page is especially appreciated, I don't have the time and patience to keep it up to date.
+The easystroke website is a wiki that anyone can edit (with the exception of the front page). Please feel free to add any information (tutorials, documentation, etc.) that might be interesting to other users. Work on the [Documentation](../Documentation) page is especially appreciated, I don't have the time and patience to keep it up to date.
 
-To find out how to translate easystroke into your native language, see [wiki:Translations].
+To find out how to translate easystroke into your native language, see [Translations](../Translations).
 
 # Author
 
