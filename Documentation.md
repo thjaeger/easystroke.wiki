@@ -55,7 +55,7 @@ If you'd like several application to be have in a similar way, you may combine t
 
 'Gesture Button' allows you to choose which button strokes are performed with. The default is the middle button as this is the button that corresponds to the side switch on tablet pens. Note that the left mouse button (on a touch screen or a passive digitizer) works reasonably well, too.
 
-[Advanced Gestures](../FeatureAdvancedGestures) have their own documentation page.
+[Advanced Gestures](FeatureAdvancedGestures) have their own documentation page.
 
 Since it hard to perform clicks without any motion on most pointing devices and since it is also difficult to reliably recognize gestures that are too short, easystroke will only treat motions as gestures that have a certain minimum length. This length can be configured using the 'Treat it as a click if the cursor isn't moved more than this many pixels away from the original position' option.
 
