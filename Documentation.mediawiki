@@ -4,12 +4,12 @@ Easystroke is a gesture-recognition program, which can execute predefined action
 
 Say you want to use gestures to switch tabs in Firefox. 
 
-1 Click on the tray icon to open the program's configuration dialog 
-1 Click _Add Action_ to define your first action. An editable text field appears showing the preliminary name of the gesture, _Gesture 1_. 
-1 Change the name to _tab-left_, 
-1 Select _Key_ in the type column 
-1 Press the key combination that goes one tab to the left, namely _Ctrl+Page Up_ (you could also use _Ctrl+Left_, but that won't work in some other apps such as gnome-terminal). 
-1 Click on _Record Stroke_, hold down the middle button and move your mouse to the left. Of course you could have just as well used any other shape, including something curvy. 
+# Click on the tray icon to open the program's configuration dialog 
+# Click _Add Action_ to define your first action. An editable text field appears showing the preliminary name of the gesture, _Gesture 1_. 
+# Change the name to _tab-left_, 
+# Select _Key_ in the type column 
+# Press the key combination that goes one tab to the left, namely _Ctrl+Page Up_ (you could also use _Ctrl+Left_, but that won't work in some other apps such as gnome-terminal). 
+# Click on _Record Stroke_, hold down the middle button and move your mouse to the left. Of course you could have just as well used any other shape, including something curvy. 
 
 A _tab-right_ gesture can be defined in the same way, this time moving the mouse to the right (the key combination is _Ctrl+Page Down_, by the way). If you open a Firefox window with a bunch of open tabs, you can now switch tabs just by drawing the gestures you just defined, without having to move you mouse to the other end of the screen).
 
