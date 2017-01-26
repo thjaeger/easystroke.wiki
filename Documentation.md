@@ -15,11 +15,11 @@ A _tab-right_ gesture can be defined in the same way, this time moving the mouse
 
 The rest of the document describes the program's options in more detail. Note that preferences are always saved instantly, so you don't need to worry about losing your newly-recorded strokes if there is a crash. You can quit easystroke by right-clicking on the tray icon and selecting _Quit_.
 
+# Action types
 [[Image(MiscWikiFiles:easystroke-actions.png)]]
 
 This is the list of strokes and their associated actions. Adding and deleting lines and recording strokes is straightforward, but let's have a look at the different actions that are currently supported
 
-# Action types
 ## Command
 
 Executes a shell command. For example, you could use the tool _xte_ (from the Debian/Ubuntu package _xautomation_) to emulate an arbitrary sequence of key presses (but see below for single key presses).
