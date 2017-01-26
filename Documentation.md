@@ -19,40 +19,42 @@ The rest of the document describes the program's options in more detail. Note th
 
 This is the list of strokes and their associated actions. Adding and deleting lines and recording strokes is straightforward, but let's have a look at the different actions that are currently supported
 
-# Command
+# Action types
+## Command
 
 Executes a shell command. For example, you could use the tool _xte_ (from the Debian/Ubuntu package _xautomation_) to emulate an arbitrary sequence of key presses (but see below for single key presses).
 
-# Key
+## Key
 
 Emulates a single key press, possibly with modifiers held down.
 
-# Text
+## Text
 
 Inserts a fixed text into the application.  For characters that are not associated with any key on the keyboard, this requires working Unicode input (which generally present in gtk applications).
 
-# Ignore
+## Ignore
 
 Sends the next "stroke" directly to the application. An useful feature of this action is that it can also hold down a modifier for the next thing you do with your mouse: To set this up, click on the entry in the _Argument_ column and hold down the modifier(s) and in arbitrary key. So for example, in most window managers, you can move or resize windows using the _move_ action in the screenshot above.
 
-# Scroll
+## Scroll
 
 Allows you to emulate a scroll wheel by moving your mouse/pen up or down. The action is active until you press and release any button.  You can define an additional modifiers to be held down in the same way as for _Ignore_.
 
-# Button
+## Button
 
 Emulates a button press, again possibly with modifiers. If you need to be able to move the pointer while the button is held down, consider using the 'Ignore' action or [FeatureAdvancedGestures Advanced Gestures].
 
-# Misc
+## Misc
   * 'Unminimize' undoes the last minimize actions
   * 'Show/Hide' brings up or hides the configuration dialog
   * 'Disable (Enable)' disables (or enables if invoked from the command line) the program.
 
 [[Image(MiscWikiFiles:easystroke-apps.png)]]
 
+# Application and Groups 
 By default, gestures work in any application (unless the application is disabled entirely, which can be set up on the _Preferences_ tab).  This feature allows you to set up easystroke to behave differently depending on which application the cursor is in.  To use the feature, simply open the _Applications_ expander on the _Actions_ tab.  You can maintain a list of applications, whose behavior differs from the default by using the _Add Application_ and _Remove Application_ buttons.  The special entry _Default_ refers to all other applications.  To edit the list of gestures for an application simply click on the application.
 
-It is important to understand how application-dependent gestures are stored:  Rather than maintaining a list of actions for each application, easystroke only stores the *difference* to its parent node _Default_.  This means that all default actions are available in your applications, and if you add or delete a gesture in the _Default_ actions, this change will be reflected in all applications.  On the other hand, adding, changing or deleting gestures for a specific application never affects the list of default actions in any way, and you can revert to the default at any time using the _Reset Action(s)_ button.  You can even bring actions back from the dead by enabling the _Show deleted rows_ check box and then resetting the deleted actions.  It is easy to tell which actions have been changed compared with the default: changed entries are rendered bold; deleted actions appear grayed out.
+It is important to understand how application-dependent gestures are stored:  rather than maintaining a list of actions for each application, easystroke only stores the *difference* to its parent node _Default_.  This means that all default actions are available in your applications, and if you add or delete a gesture in the _Default_ actions, this change will be reflected in all applications.  On the other hand, adding, changing or deleting gestures for a specific application never affects the list of default actions in any way, and you can revert to the default at any time using the _Reset Action(s)_ button.  You can even bring actions back from the dead by enabling the _Show deleted rows_ check box and then resetting the deleted actions.  It is easy to tell which actions have been changed compared with the default: changed entries are rendered bold; deleted actions appear grayed out.
 
 The power of this approach is best illustrated by an example:  The screenshot above shows some modifications that were made to the action list for the gnome-terminal application.  Most applications with a tabbed interface use Ctrl+T as a shortcut for opening a tab, but gnome-terminal uses the non-standard Shift+Ctrl+T combination, so that the user can use Ctrl+T to interact with terminal applications.  In easystroke, we can simply change the key combination for gnome-terminal to Shift+Ctrl+T without affecting any other applications.  Similarly, gnome-terminal doesn't support to reopen a closed tab, so we can simply delete the action from the list.
 
