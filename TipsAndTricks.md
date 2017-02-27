@@ -1,4 +1,4 @@
-Configure Tap Zones and use them as buttons and sepearte scroll wheels. Ive detailed it here
+Configure Tap Zones and use them as buttons and separate scroll wheels. I've detailed it here
 
 Configure Tap Zones- http://ubuntuforums.org/showthread.php?t=1824870
 Set up tap zones to perform buttons and scroll wheels-  http://ubuntuforums.org/showthread.php?t=1859936
