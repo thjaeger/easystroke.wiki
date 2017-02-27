@@ -6,7 +6,8 @@ Set up tap zones to perform buttons and scroll wheels-  http://ubuntuforums.org/
 *Using Easystroke to perform like Scrybe Gesture Workflows — Searching and Shopping*
 
 First install xsel
-sudo apt-get install xsel
+
+    sudo apt-get install xsel
 
 we will be using a command type
 
@@ -18,7 +19,7 @@ in the command entry type:
 	
 	
 
-now choose a gesture, lets choose a shape w
+now choose a gesture, lets choose a shape `w`
 
 highlight a word and perform the gesture and you should be there.
 
