@@ -32,18 +32,20 @@ As for now, easystroke is in an unmaintained state.
 - The last release was on 23. March 2013, so ~6 Years ago.
 - Even the master tree is not build-able any more without patches from unmerged pull requests. 
 - As we do not have the credentials for this repository and the sourceforge page, an alternative solution has to be found. 
-- Many distributions still build their packages from 0.6.0 release, which causes numerous problems.
+- Many distributions still build their packages from 0.6.0 release, which causes numerous problems. 
+  - A list of the commits to git master since release can be found [here](https://github.com/thjaeger/easystroke/pull/10#issuecomment-444132355)
+  - On Ubuntu's bug tracker for example, there are numerous bug entries where fixes are available, but they are not applied there.
 
 **The steady flow of pull requests nevertheless shows the interest in this unique program**
 
 Preliminary source-code bugfix-release of 2018/12/05:  [patched-easystroke-master.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (already patched, patches included for reference)
 
-Preliminary binary-code bugfix-release of 2018/12/05:  [patched-easystroke-master-build.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) ( built on Ubuntu 18.04; easystroke can be run directly from its source directory)
+Preliminary binary-code bugfix-release of 2018/12/05:  [patched-easystroke-master-build.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (built on Ubuntu 18.04; easystroke can be run directly from its source directory)
 
 Preliminary Debian package release with all patches applied:
 [easystroke_0.6.0-0ubuntu8_amd64.deb](http://openartisthq.org/easystroke/easystroke_0.6.0-0ubuntu8_amd64.deb) (built on Ubuntu 18.04)
 
-These patches were applied on top of git master:
+These patches were applied on top of [git master](https://github.com/thjaeger/easystroke/):
 
  - [fix build failed in libsignc++ version 2.5.1 or newer](https://github.com/thjaeger/easystroke/pull/9/commits/22b28d25bb696e37e73b4bc641439b3db9f564ed) build fix
  - [Remove abs(float) function that clashes with std::abs(float)](https://github.com/thjaeger/easystroke/pull/8/commits/9e2c32390c5c253aade3bb703e51841748d2c37e) build fix
