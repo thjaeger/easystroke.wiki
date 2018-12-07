@@ -40,7 +40,7 @@ As for now, easystroke is in an unmaintained state.
 
 Preliminary source-code bugfix-release of 2018/12/05:  [patched-easystroke-master.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (already patched, patches included for reference)
 
-Preliminary binary-code bugfix-release of 2018/12/05:  [patched-easystroke-master-build.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (built on Ubuntu 18.04; easystroke can be run directly from its source directory)
+Preliminary binary bugfix-release of 2018/12/05: [AppImage](http://openartisthq.org/easystroke/easystroke-0.6.0-1ubuntu12-x86_64.AppImage) (built on Ubuntu 18.04; easystroke can be run directly by making it executable and double clicking it.)
 
 Preliminary Debian package release with all patches applied:
 [easystroke_0.6.0-0ubuntu8_amd64.deb](http://openartisthq.org/easystroke/easystroke_0.6.0-0ubuntu8_amd64.deb) (built on Ubuntu 18.04)
