@@ -3,6 +3,11 @@ Easystroke is written in C++ and uses gtkmm for its GUI, but it also depends on 
 # Debian/Ubuntu
 	
 	sudo apt-get install g++ libboost-serialization-dev libgtkmm-3.0-dev libxtst-dev libdbus-glib-1-dev intltool xserver-xorg-dev
+
+or
+
+	
+	sudo apt-get build-dep easystroke
 	
 NOTE: Easystroke 5.x and below need libgtkmm-2.4-dev to build, not 3.0.
 
@@ -26,7 +31,7 @@ For Pardus, you also have to add -lXi to the LIBS row in the Makefile in order t
 # Releases
 ~~[Sourceforge download page](http://sourceforge.net/project/showfiles.php?group_id=229797)~~
 
-As for now, easystroke is in an unmaintained state. 
+NOTE: As for now, easystroke is in an unmaintained state. 
 
 - The original author is not available. 
 - The last release was on 23. March 2013, so ~6 Years ago.
@@ -38,22 +43,44 @@ As for now, easystroke is in an unmaintained state.
 
 **The steady flow of pull requests nevertheless shows the interest in this unique program**
 
-Preliminary source-code bugfix-release of 2018/12/05:  [patched-easystroke-master.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (already patched, patches included for reference)
+- Preliminary binary bugfix-release of 2018/12/05: [AppImage](http://openartisthq.org/easystroke/easystroke-0.6.0-1ubuntu12-x86_64.AppImage) (built on Ubuntu 18.04; easystroke should run directly by making it executable and double clicking it.)
 
-Preliminary binary bugfix-release of 2018/12/05: [AppImage](http://openartisthq.org/easystroke/easystroke-0.6.0-1ubuntu12-x86_64.AppImage) (built on Ubuntu 18.04; easystroke can be run directly by making it executable and double clicking it.)
-
-Preliminary Debian package release with all patches applied:
+- Preliminary Debian package release with all patches applied:
 [easystroke_0.6.0-0ubuntu8_amd64.deb](http://openartisthq.org/easystroke/easystroke_0.6.0-0ubuntu8_amd64.deb) (built on Ubuntu 18.04)
 
-These patches were applied on top of [git master](https://github.com/thjaeger/easystroke/):
+- Preliminary source-code bugfix-release of 2018/12/05:  [patched-easystroke-master.tar.bz2](http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2) (already patched, patches included for reference)
 
- - [fix build failed in libsignc++ version 2.5.1 or newer](https://github.com/thjaeger/easystroke/pull/9/commits/22b28d25bb696e37e73b4bc641439b3db9f564ed) build fix
- - [Remove abs(float) function that clashes with std::abs(float)](https://github.com/thjaeger/easystroke/pull/8/commits/9e2c32390c5c253aade3bb703e51841748d2c37e) build fix
- - [fixed recurring crash when trying to render 0x0 tray icon](https://github.com/thjaeger/easystroke/pull/10/commits/140b9cae66ba874bf0994eea71210baf417a136e) bug fix
- - [dont-ignore-xshape-when-saving.patch](https://aur.archlinux.org/cgit/aur.git/tree/dont-ignore-xshape-when-saving.patch?h=easystroke-git) bug fix, fixes [Changing 'method to show gestures' to Xshape does not persist](https://bugs.launchpad.net/ubuntu/+source/easystroke/+bug/1728746)
-- [switch from fork to g_spawn_async](https://github.com/thjaeger/easystroke/pull/6/commits/0e60f1630fc6267fcaf287afef3f8c5eaafd3dd9) bug fix `This fixes a serious bug that can lead to system instability. Without this patch, if a 'Command' action is commonly used, it will lead to so many zombie processes that the OS will be unable to launch additional processes.`
- - [add-toggle-option.patch](https://aur.archlinux.org/cgit/aur.git/tree/add-toggle-option.patch?h=easystroke-git) new feature: adds a actvation/deactivation toggle when right-clicking the tray icon
- - [easystroke-0.6.0-gnome3-fix-desktop-file](https://src.fedoraproject.org/cgit/rpms/easystroke.git/commit/?id=4d59e8e1e849a09887c4588c84a1e1e02c350949) cosmetic fix
+   - Short instructions for compiling (after you installed the build-dependencies for your distribution as stated above) : 
+
+   ```
+   wget http://openartisthq.org/easystroke/patched-easystroke-master.tar.bz2
+   tar xvjf patched-easystroke-master.tar.bz2
+   cd patched-easystroke-master/easystroke
+   make
+   ```
+
+  then run it with
+   `./easystroke`
+
+  or install it to /usr/local with
+   `sudo make install` 
+
+  (in case your distribution does not have sudo installed, it's obviously just "make install"
+
+
+
+
+
+- These patches were applied on top of [git master](https://github.com/thjaeger/easystroke/):
+
+   - [fix build failed in libsignc++ version 2.5.1 or newer](https://github.com/thjaeger/easystroke/pull/9/commits/22b28d25bb696e37e73b4bc641439b3db9f564ed) build fix
+   - [Remove abs(float) function that clashes with std::abs(float)](https://github.com/thjaeger/easystroke/pull/8/commits/9e2c32390c5c253aade3bb703e51841748d2c37e) build fix
+   - [fixed recurring crash when trying to render 0x0 tray icon](https://github.com/thjaeger/easystroke/pull/10/commits/140b9cae66ba874bf0994eea71210baf417a136e) bug fix
+   - [dont-ignore-xshape-when-saving.patch](https://aur.archlinux.org/cgit/aur.git/tree/dont-ignore-xshape-when-saving.patch?h=easystroke-git) bug fix, fixes [Changing 'method to show gestures' to Xshape does not persist](https://bugs.launchpad.net/ubuntu/+source/easystroke/+bug/1728746)
+   - [switch from fork to g_spawn_async](https://github.com/thjaeger/easystroke/pull/6/commits/0e60f1630fc6267fcaf287afef3f8c5eaafd3dd9) bug fix `This fixes a serious bug that can lead to system instability. Without this patch, if a 'Command' action is commonly used, it will lead to so many zombie processes that the OS will be unable to launch additional processes.`
+   - [add-toggle-option.patch](https://aur.archlinux.org/cgit/aur.git/tree/add-toggle-option.patch?h=easystroke-git) new feature: adds a actvation/deactivation toggle when right-clicking the tray icon``
+   - [easystroke-0.6.0-gnome3-fix-desktop-file](https://src.fedoraproject.org/cgit/rpms/easystroke.git/commit/?id=4d59e8e1e849a09887c4588c84a1e1e02c350949) cosmetic fix
+
 
 A list of all available Patches can be found [here](https://github.com/thjaeger/easystroke/pull/10#issuecomment-444132355) for now.
 
