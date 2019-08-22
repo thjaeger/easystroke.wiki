@@ -13,7 +13,7 @@ NOTE: Easystroke 5.x and below need libgtkmm-2.4-dev to build, not 3.0.
 
 # Fedora
 	
-	yum install gcc-c++ gtkmm24-devel dbus-glib-devel boost-devel libXtst-devel intltool
+	yum install gcc-c++ gtkmm30-devel dbus-glib-devel boost-devel libXtst-devel intltool
 	
 NOTE: You might have to install 'xorg-x11-server-devel' for easystroke to compile probably (I had to).
 
