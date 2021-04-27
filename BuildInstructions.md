@@ -28,6 +28,12 @@ NOTE: You might have to install 'xorg-x11-server-sdk' to successfully build on 1
 	
 For Pardus, you also have to add -lXi to the LIBS row in the Makefile in order to get the app to compile.
 
+# Manjaro (Arch)
+
+```
+pacman -S boost-libs xorg-server-devel
+```
+
 # Releases
 ~~[Sourceforge download page](http://sourceforge.net/project/showfiles.php?group_id=229797)~~
 
