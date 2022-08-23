@@ -1,4 +1,4 @@
-# Easystroke is unmaintened. Try https://github.com/berkeleybross/easy-gesture, its an actively maintained fork. 
+# Easystroke is unmaintained. Try [berkeleybross/easy-gesture](https://github.com/berkeleybross/easy-gesture), it's an actively maintained fork. 
 
 ## **The original author is not responding, and we have no control over this github repository, as well as the Sourceforge Page.**
 
