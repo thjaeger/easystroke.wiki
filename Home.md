@@ -1,10 +1,41 @@
-# Easystroke is unmaintained. Try [berkeleybross/easy-gesture](https://github.com/berkeleybross/easy-gesture), it's an actively maintained fork. 
+# Easystroke is unmaintained. 
 
-## **The original author is not responding, and we have no control over this github repository, as well as the Sourceforge Page.**
+## But there is a modern replacement,  [https://github.com/jersou/mouse-actions](https://github.com/jersou/mouse-actions), 
+which works on both X11 and Wayland. It is written in Rust, and also has a nice GUI since a few months, for configuring it. The autor states he uses it since one Year without crashes (which easystroke and forks never accomplished, tbh)
 
-Easystroke is a gesture-recognition application for X11. Gestures or strokes are movements that you make with you mouse (or your pen, finger etc.) while holding down a specific mouse button. Easystroke will execute certain actions if it recognizes the stroke; currently easystroke can emulate key presses, execute shell commands, hold down modifiers and emulate a scroll wheel. The program was designed with Tablet PCs in mind and can be used effectively even without access to a keyboard. Easystroke tries to provide an intuitive and efficient user interface, while at the same time being highly configurable and offering many advanced features.
+## orignal [Message](https://github.com/bjbr-dev/easy-gesture/issues/9#issuecomment-1529706241) of Mouse-Actions Developer:
 
-# News
+Hi ! I'm the [mouse-actions](https://github.com/jersou/mouse-actions) developer. This project has a GUI config now (since 2 weeks) :
+
+![image](https://github.com/thjaeger/easystroke/assets/8189198/904c26b1-ea5a-4088-863c-c1171aadae97)
+
+
+I use it since one year without X11 crash, but the mouse-actions program crash sometime when new device is added.
+
+I don't test it on Wayland, but it should work because mouse-actions use [rdev](https://github.com/Narsil/rdev) that use [evdev](https://en.wikipedia.org/wiki/Evdev). evdev is upstream of Wayland, mouse-actions should work with Wayland for gestures, but not for edges events (mouse absolute position is not available on Wayland).
+If mouse-actions doesn't work on Wayland now, I think I can fix it quickly.
+
+mouse-actions is fully functional for my use, but if it is used by other people, I will take some time to improve it (fix, refactor, multi-platform support, ...).
+
+edit: if you try it, see https://github.com/jersou/mouse-actions#requirement- ! in short :
+
+`sudo usermod -a -G plugdev $USER`
+`sudo usermod -a -G input $USER`
+`sudo tee /etc/udev/rules.d/80-mouse-actions.rules <<<'KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"'`
+
+... and restart the desktop session
+
+
+
+
+
+## **The original author of easy-stroke is not responding, and we have no control over this github repository, as well as the Sourceforge Page.**
+
+# OLD WIKI CONTENT:
+
+Easystroke was a gesture-recognition application for X11. Gestures or strokes are movements that you make with you mouse (or your pen, finger etc.) while holding down a specific mouse button. Easystroke would execute certain actions if it recognizes the stroke; currently easystroke can emulate key presses, execute shell commands, hold down modifiers and emulate a scroll wheel. The program was designed with Tablet PCs in mind and can be used effectively even without access to a keyboard. Easystroke tries to provide an intuitive and efficient user interface, while at the same time being highly configurable and offering many advanced features.
+
+### News
   * [2018-12-05] Maintenance Update. As development has stalled, and the original Author is not available, but the program is still widely used, an update in terms of bugfixing and maintenance of the code has been attempted. See [BuildInstructions](https://github.com/thjaeger/easystroke/wiki/BuildInstructions) for more information.
   * [2013-03-27] Released 0.6.0 This release contains few user-visible changes beside a few bugfixes.  Easystroke has been ported to gtk3 and event handling code has been refactored in anticipation of touch support.  Unfortunately, touch grab support in the X server is still too fragile for easystroke to be able to take advantage of it (you can preview touch support on the 'touch' branch).
   * [2012-10-06] Released 0.5.6 This release incorporates fixes for most of the issues that have come up over the last year or so.  It also adds Hungarian translations.  Stay tuned, 0.6.0 with gtk3 and improved touch support will be released soon.  The 0.5 branch will not see any new features, only bugfixes if necessary.
@@ -38,18 +69,18 @@ Easystroke is a gesture-recognition application for X11. Gestures or strokes are
   * [2008-06-19] Released 0.1.1. This version introduces [FeatureClickDuringStroke], which allows you to emulate a mouse click by clicking a second button during a stroke (which can essentially turn a one-button tablet pen into three-button mouse).
   * [2008-06-14] Released 0.1. This is first public release.
 
-# Download
+### Download
 
 Releases can be found on the [sourceforge download page](http://sourceforge.net/project/showfiles.php?group_id=229797). See the [BuildInstructions Build Instructions] to learn how to build easystroke from source or see below if there are pre-built packages available for your distribution.
 
-## Ubuntu
+#### Ubuntu
 You can find i386 and amd64 .debs for Ubuntu Karmic and Hardy on the [sourceforge download page](http://sourceforge.net/project/showfiles.php?group_id=229797). These packages, along with packages for Jaunty and Lucid, are also available through the [easystroke Lauchpad PPA](https://launchpad.net/~easystroke/+archive/ppa). Just add the following two lines to your /etc/apt/sources.list file (replace karmic with the verion of ubuntu that you're running).
 	
 	deb http://ppa.launchpad.net/easystroke/ppa/ubuntu karmic main
 	deb-src http://ppa.launchpad.net/easystroke/ppa/ubuntu karmic main
 	
 
-## OpenSUSE
+#### OpenSUSE
 
 Easystroke is part of the openSUSE Contrib repository and the X11:Utilities devel 
 repository, see the [openSUSE Build Service](http://software.opensuse.org/search?baseproject=ALL&p=1&q=easystroke) for a list available builds.
@@ -61,7 +92,7 @@ You can fetch the [latest development tree](http://github.com/thjaeger/easystrok
 	git clone git://github.com/thjaeger/easystroke.git
 	
 
-# Documentation
+### Documentation
 
 [Documentation](Documentation)
 
@@ -71,7 +102,7 @@ You can fetch the [latest development tree](http://github.com/thjaeger/easystrok
 
 Easystroke is distributed under the [ISC License](http://github.com/thjaeger/easystroke/tree/master%2FLICENSE?raw=true).
 
-# How can I help out?
+### How can I help out?
 
 If you encounter any bugs or problems with easystroke, please report them, preferably using [trac](https://sourceforge.net/apps/trac/easystroke/report) (be sure to assign the ticket to me (thjaeger), so that I get notified by e-mail). Feature suggestions are also welcome, but note that I only have limited time to implement new features (usually, changes in the X server are enough to keep me busy).
 
@@ -79,6 +110,6 @@ The easystroke website is a wiki that anyone can edit (with the exception of the
 
 To find out how to translate easystroke into your native language, see [Translations](Translations).
 
-# Author
+### Author
 
 Easystroke is being developed by [Thomas Jaeger](mailto:ThJaeger@gmail.com). Comments, suggestions, bug reports, patches and criticism are very welcome!
