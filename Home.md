@@ -31,7 +31,7 @@ edit: if you try it, see https://github.com/jersou/mouse-actions#requirement- ! 
 ***
 ***
 ***
-## **The original author of easy-stroke is not responding, and we have no control over this github repository, as well as the Sourceforge Page.**
+## **The original author of Easystroke is not responding, and we have no control over this github repository, as well as the Sourceforge Page.**
 
 # OLD WIKI CONTENT (for historical purposes):
 
