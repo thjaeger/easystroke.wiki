@@ -3,7 +3,7 @@
 ## But there is a modern replacement,  [https://github.com/jersou/mouse-actions](https://github.com/jersou/mouse-actions), 
 which works on both X11 and Wayland. It is written in Rust, and also has a nice GUI since a few months, for configuring it. The autor states he uses it since one Year without crashes (which easystroke and forks never accomplished, tbh)
 
-## origInal [Message](https://github.com/bjbr-dev/easy-gesture/issues/9#issuecomment-1529706241) of Mouse-Actions Developer:
+## original [Message](https://github.com/bjbr-dev/easy-gesture/issues/9#issuecomment-1529706241) of Mouse-Actions Developer:
 
 Hi ! I'm the [mouse-actions](https://github.com/jersou/mouse-actions) developer. This project has a GUI config now (since 2 weeks) :
 
